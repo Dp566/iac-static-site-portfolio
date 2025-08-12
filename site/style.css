@@ -1,0 +1,200 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    color: #222;
+    min-height: 100vh;
+}
+
+header {
+    background: linear-gradient(90deg, #4f8ef7 60%, #6fc3df 100%);
+    color: #fff;
+    padding: 2.5rem 1rem 2rem 1rem;
+    text-align: center;
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+    box-shadow: 0 4px 24px rgba(79, 142, 247, 0.18);
+    position: relative;
+    overflow: hidden;
+}
+
+header::after {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: url('https://www.transparenttextures.com/patterns/cubes.png');
+    opacity: 0.08;
+    pointer-events: none;
+}
+
+header h1 {
+    font-size: 2.8rem;
+    margin-bottom: 0.5rem;
+    letter-spacing: 2px;
+    font-weight: 700;
+    text-shadow: 1px 2px 8px rgba(0,0,0,0.08);
+}
+
+header p {
+    font-size: 1.25rem;
+    margin-top: 0;
+    font-weight: 300;
+    letter-spacing: 1px;
+}
+
+main {
+    padding: 2.5rem 1.5rem;
+    max-width: 900px;
+    margin: 2.5rem auto;
+    background: #fff;
+    border-radius: 22px;
+    box-shadow: 0 2px 24px rgba(79, 142, 247, 0.10);
+    border: 1px solid #e3e8f0;
+}
+
+.profile-card {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    background: linear-gradient(90deg, #e3f0ff 60%, #f5f7fa 100%);
+    border-radius: 18px;
+    box-shadow: 0 2px 12px rgba(79, 142, 247, 0.09);
+    padding: 1.5rem 2rem;
+    margin-bottom: 2.5rem;
+    border-left: 5px solid #4f8ef7;
+}
+
+.profile-img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 3px solid #4f8ef7;
+    object-fit: cover;
+    box-shadow: 0 2px 8px rgba(79, 142, 247, 0.13);
+}
+
+.contact-btn {
+    display: inline-block;
+    margin-top: 0.5rem;
+    padding: 0.5rem 1.2rem;
+    background: #4f8ef7;
+    color: #fff;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background 0.2s;
+}
+.contact-btn:hover {
+    background: #2d3a4a;
+}
+
+section {
+    margin-bottom: 2.5rem;
+}
+
+h2 {
+    color: #4f8ef7;
+    margin-bottom: 1.2rem;
+    font-size: 1.7rem;
+    border-left: 5px solid #4f8ef7;
+    padding-left: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+ul > li {
+    margin-bottom: 1.7rem;
+    background: linear-gradient(90deg, #e3f0ff 60%, #f5f7fa 100%);
+    border-radius: 12px;
+    padding: 1.2rem 1.7rem;
+    box-shadow: 0 2px 8px rgba(79, 142, 247, 0.07);
+    border-left: 4px solid #4f8ef7;
+    transition: transform 0.15s, box-shadow 0.15s;
+}
+ul > li:hover {
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: 0 6px 24px rgba(79, 142, 247, 0.13);
+}
+
+ul ul {
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    padding-left: 1.2rem;
+    list-style: disc;
+    color: #444;
+    font-size: 1rem;
+}
+
+.skills-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 0.7rem 1.2rem;
+    margin: 1.5rem 0;
+    padding: 0;
+    list-style: none;
+}
+.skills-list li {
+    background: #f0f4fa;
+    border-radius: 8px;
+    padding: 0.7rem 1rem;
+    font-size: 1rem;
+    box-shadow: 0 1px 4px rgba(79, 142, 247, 0.05);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+strong {
+    color: #2d3a4a;
+    font-size: 1.13rem;
+    font-weight: 600;
+}
+
+footer {
+    background: #222;
+    color: #fff;
+    text-align: center;
+    padding: 1.2rem;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    margin-top: 2.5rem;
+    font-size: 1.05rem;
+    letter-spacing: 1px;
+    box-shadow: 0 -2px 12px rgba(79, 142, 247, 0.08);
+}
+
+@media (max-width: 600px) {
+    main {
+        padding: 1rem 0.5rem;
+        border-radius: 10px;
+    }
+    .profile-card {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1rem 0.7rem;
+        border-radius: 10px;
+    }
+    .profile-img {
+        width: 70px;
+        height: 70px;
+    }
+    header {
+        padding: 1.5rem 0.5rem 1rem 0.5rem;
+        border-bottom-left-radius: 18px;
+        border-bottom-right-radius: 18px;
+    }
+    h2 {
+        font-size: 1.2rem;
+        padding-left: 0.4rem;
+    }
+    ul > li {
+        padding: 0.7rem 0.7rem;
+        border-radius: 7px;
+    }
+}
